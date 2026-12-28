@@ -17,5 +17,5 @@ air_dens_cf <- function(T.actual,
                         P.ref = 760) {
   T.ref.K <- 273.15 + T.ref
   T.actual.K <- 273.15 + T.actual
-  T.actual.K / T.ref.K * 760 / P.actual
+  T.actual.K / T.ref.K * P.ref / P.actual
 }
