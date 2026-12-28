@@ -1,3 +1,8 @@
+# radsafer (version 2.4.2)
+***2026-12-28*** 
+Edited `air_dens_cf`. Prior version did not provide workable reference pressures other than 760 mm Hg. Credit to Nezhinskiy.
+
+
 # radsafer (version 2.4.1)
 ***2026-07-13*** 
 Added minimum energy argument for RN_plot_spectrum to use with photon plots. This is to allow removal of high levels of X-rays that sometimes is present in such plots.
