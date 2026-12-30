@@ -47,6 +47,7 @@ corrections:
 ##### Use the radionuclide library to find the half-life
 
 ``` r
+library(radsafer)
 dk_correct(RN_select = "Sr-90",
            date1 = "2015-01-01", #Original activity date
            date2 = c("2025-01-01","2035-01-01"), #Decay to these dates
@@ -66,7 +67,7 @@ dk_correct(half_life = 10, #10 something - need unit
            time_unit = "y",#unit is years
            date1 = "2010-01-01") #original date is identified 
 #>  half_life RefValue    RefDate   TargDate  dk_value
-#>         10        1 2010-01-01 2026-07-14 0.3179556
+#>         10        1 2010-01-01 2026-12-30 0.3079176
 # Since date2 is not identified, it defaults to the computer's system date "today".
 ```
 
@@ -152,7 +153,7 @@ disk_to_disk_solid_angle(r.source = 45/2, gap = 20, r.detector = 12.5, runs = 1e
 <img src="man/figures/README-unnamed-chunk-8-1.png" alt="" width="100%" />
 
     #>    mean_eff         SEM
-    #>  0.05132699 0.002208406
+    #>  0.04766917 0.002133428
 
     scaler_sim(true_bkg = 50, true_samp = 10, ct_time = 20, trials = 1e5)
 
@@ -180,8 +181,8 @@ mcnp_sdef_erg_line("Co-60", photon = TRUE, cut = 0.01, erg.dist = 13)
 #> # ℹ 1 more row
 
 mcnp_matrix_rotations("z", 30)
-#> [1]  0.8660254  0.5000000  0.0000000 -0.5000000  0.8660254  0.0000000
-#> [7]  0.0000000  0.0000000  1.0000000
+#> [1]  0.8660254  0.5000000  0.0000000 -0.5000000  0.8660254  0.0000000  0.0000000
+#> [8]  0.0000000  1.0000000
 ```
 
 ## Getting help

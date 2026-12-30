@@ -1,3 +1,7 @@
+# radsafer (version 2.4.3)
+***2026-12-30*** 
+Readme check suggested need to add library(radsafer).
+
 # radsafer (version 2.4.2)
 ***2026-12-28*** 
 Edited `air_dens_cf`. Prior version did not provide workable reference pressures other than 760 mm Hg. Credit to Nezhinskiy.
